@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://yonggang-club-note.hwagok-karaoke-insider.xyz/sitemap.xml
+Sitemap: https://yonggang-club-note.hwagok-karaoke-insider.xyz/sitemap-pages.xml
